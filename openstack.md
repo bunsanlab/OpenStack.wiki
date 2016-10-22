@@ -11,14 +11,14 @@ losetup /dev/loop0 /root/cinder.img
 ```
 parted -s /dev/loop0 'mklabel gpt'
 parted -s /dev/loop0 'mkpart primary 0 -1'
-  (- Warning 無視)
+#(- Warning 無視)
 parted -s /dev/loop0 'set 1 lvm on'
 parted -s /dev/loop0 'print'
 partprobe /dev/loop0
 pvcreate -y -ff /dev/loop0p1
-  (- successfully create)
+#(- successfully create)
 vgcreate -y -f cinder-volumes /dev/loop0p1
-  (- successfully create)
+#(- successfully create)
 ```
 
 ###4. OpenStackインストール用 リポジトリインストール
