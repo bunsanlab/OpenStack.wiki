@@ -21,22 +21,22 @@ vgcreate -y -f cinder-volumes /dev/loop0p1
 #(- successfully create)
 ```
 
-###4. OpenStackインストール用 リポジトリインストール
+###2. OpenStackインストール用 リポジトリインストール
 ```
 yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
 ```
 
-###5. リポの適用
+###3. リポの適用
 ```
 yum update -y
 ```
 
-###6. Packstack インストール
+###4. Packstack インストール
 ```
 yum install -y openstack-packstack
 ```
 
-###7. アンサーファイルの作成
+###5. アンサーファイルの作成
 ```
 cd /root
 packstack --gen-answer=param.txt
@@ -55,13 +55,13 @@ CONFIG_PROVISION_DEMO=n
 ```
 
 
-###8. 不要なサービスを停止
+###6. 不要なサービスを停止
 ```
 systemctl stop postfix
 systemctl disable postfix
 ```
 
-###9. OpenStackの自動構築
+###7. OpenStackの自動構築
 ```
 cd /root
 packstack --answer-file=param.txt
@@ -73,7 +73,7 @@ ip a
 reboot
 ```
 
-###10. 各種サービスの起動
+###8. 各種サービスの起動
 ```
 systemctl is-enabled rabbitmq-server
 systemctl is-enabled httpd
