@@ -75,3 +75,10 @@ LC_ALL=en_US.utf-8
 
 ###12. Packstack インストール
 * yum install -y openstack-packstack
+
+###13. NTP Serverの設定
+* yum install -y ntp
+* vi /etc/ntp.conf
+  - ・・・
+  - server 127.127.1.0
+  - ・・・
