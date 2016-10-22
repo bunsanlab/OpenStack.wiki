@@ -4,4 +4,4 @@ Welcome to the OpenStack wiki!
 
 [CentOS7 Setup1](centos7-1)
 
-[OpenStack](openstack)
+[OpenStackのインストール](openstack)
