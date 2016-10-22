@@ -16,3 +16,7 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 
 ####1-3. /etc/sysconfig/network-scripts/ifcfg-ens～」のリネーム  
       * NICファイルの中身の命名も一緒に変更（eth0などに）
+
+####1-4. eth0 eth1 に適切なIPを設定
+      * eth0は外部IP eth1 はOpenStackのprivateIP
+
