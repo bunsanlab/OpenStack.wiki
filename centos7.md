@@ -56,5 +56,11 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 * parted -s /dev/loop0 'set 1 lvm on'
 * parted -s /dev/loop0 'print'
 
+* partprobe /dev/loop0
+* pvcreate -y -ff /dev/loop0p1
+  -successfully create
+* vgcreate -y -f cinder-volumes /dev/loop0p1
+  -successfully create
+
 
 
