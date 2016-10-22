@@ -1,6 +1,7 @@
 Welcome to the OpenStack wiki!
 
-OpenStackの構築手順
+OpenStackの構築手順  
+
 [CentOS7 Setup](centos7)
 [OpenStackのインストール](openstack)
 
