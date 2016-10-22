@@ -2,7 +2,7 @@
 
 
 ###1. CentOS NIC 命名規則修正
-#####1-1 vi /etc/default/grub  の編集
+####1-1 vi /etc/default/grub  の編集
 before
 ```
 GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm.lv=centos/root crashkernel=auto  vconsole.keymap=us rhgb quiet"
