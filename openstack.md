@@ -53,3 +53,17 @@ CONFIG_NEUTRON_OVS_BRIDGE_IFACES=br-ex:eth0,br-priv:eth1
 CONFIG_NEUTRON_OVS_TUNNEL_IF=eth1
 CONFIG_PROVISION_DEMO=n
 ```
+
+###8. OpenStackの自動構築
+* cd /root
+* packstack --answer-file=param.txt
+  - Installation completed successfully が表示されるまで待機
+* ip a
+  - NIC周りが変更されていることを確認する
+* reboot
+
+###9. 各種サービスの起動
+* systemctl is-enabled rabbitmq-server
+* systemctl is-enabled httpd
+* systemctl is-enabled neutron-server
+* reboot
