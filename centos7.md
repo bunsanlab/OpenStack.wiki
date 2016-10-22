@@ -28,9 +28,14 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 
 ###3. ホスト名の変更
 * vi /etc/hosts
-  - 172.16.1.2 dh170.jpn.linux.com dh170
+  - 172.16.0.2 dh170.jpn.linux.com dh170
 
 ###4. ネットワークマネージャーの停止
 * systemctl stop NetworkManager
-* systemctl disebled NetworkManager
+* systemctl disable NetworkManager
 
+###5. SELinuxの無効化
+* vi /etc/sysconfig/selinux
+  - ・・・
+  - SELINUX=disabled
+  -
