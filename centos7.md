@@ -61,6 +61,7 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
   - successfully create
 * vgcreate -y -f cinder-volumes /dev/loop0p1
   - successfully create
-
+###9. OpenStackインストール用 リポジトリインストール
+* yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
 
 
