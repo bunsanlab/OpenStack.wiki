@@ -63,6 +63,10 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
   - successfully create
 ###9. OpenStackインストール用 リポジトリインストール
 ```
-* yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
+yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
 ```
+###10. シェル変数の設定
+* vi /etc/environment
+LANG=en_US.utf-8
+LC_ALL=en_US.utf-8
 
