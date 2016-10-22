@@ -38,4 +38,8 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 * vi /etc/sysconfig/selinux
   - ・・・
   - SELINUX=disabled
-  -
+  - ・・・
+* reboot
+
+###5. Cinder用のLVMボリューム作成
+* dd if=/dev/zero of=/root/cinder.img bs=1024M count=32
