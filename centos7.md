@@ -1,7 +1,7 @@
-### OpenStack 構築手順  
+## OpenStack 構築手順  
 
 
-####1. CentOS NIC 命名規則修正
+###1. CentOS NIC 命名規則修正
 #####1-1 vi /etc/default/grub  の編集
 before
 ```
