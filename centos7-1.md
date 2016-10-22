@@ -103,3 +103,8 @@ LC_ALL=en_US.utf-8
 ###15. 不要なサービスを停止
 * systemctl stop postfix
 * systemctl disable postfix
+
+###16. OpenStackの自動構築
+* cd /root
+* packstack --answer-file=param.txt
+  - Installation completed successfully が表示されるまで待機
