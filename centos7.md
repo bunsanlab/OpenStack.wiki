@@ -22,20 +22,26 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 * 例：eth0:192.168.4.230   eth1: 172.16.0.2/24
 
 ###2. IPv6 の無効化
-* echo "net.ipv6.conf.all.disable_ipv6 = 1" >> /etc/sysctl.conf
-* sysctl -p
-  - 出力: net.ipv6.conf.all.disable_ipv6 = 1
+```
+echo "net.ipv6.conf.all.disable_ipv6 = 1" >> /etc/sysctl.conf
+sysctl -p
+#(- 出力: net.ipv6.conf.all.disable_ipv6 = 1
+```
 
 ###3. ホスト名の変更
-* vi /etc/hosts
-  - 172.16.0.2 dh170.jpn.linux.com dh170
+vi /etc/hosts　に追記
+```
+172.16.0.2 dh170.jpn.linux.com dh170
+```
 
 ###4. ネットワークマネージャーの停止
-* systemctl stop NetworkManager
-* systemctl disable NetworkManager
+```
+systemctl stop NetworkManager
+systemctl disable NetworkManager
+```
 
 ###5. SELinuxの無効化
-* vi /etc/sysconfig/selinux の以下を変更
+vi /etc/sysconfig/selinux の以下を変更
 ```
 SELINUX=disabled
 ```
