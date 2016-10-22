@@ -70,3 +70,8 @@ yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/r
 LANG=en_US.utf-8
 LC_ALL=en_US.utf-8
 
+###11. リポの適用
+* yum update -y
+
+###12. Packstack インストール
+* yum install -y openstack-packstack
