@@ -41,19 +41,33 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
   - ・・・
 * reboot
 
-###10. シェル変数の設定
+###6. シェル変数の設定
 * vi /etc/environment
 LANG=en_US.utf-8
 LC_ALL=en_US.utf-8
 
-###13. NTP Serverの設定
+###7. NTP Serverの設定
 * yum install -y ntp
 * vi /etc/ntp.conf
-  - ・・・
-  - server 127.127.1.0
-  - ・・・
-* systemctl restart ntpd
+```
+#server 0.centos.pool.ntp.org iburst
+#server 1.centos.pool.ntp.org iburst
+#server 2.centos.pool.ntp.org iburst
+#server 3.centos.pool.ntp.org iburst
+```
+をコメントアウト
+```
+server 127.127.1.0
+```
+を追記
 
-###15. 不要なサービスを停止
-* systemctl stop postfix
-* systemctl disable postfix
+
+```
+systemctl restart ntpd
+```
+
+###8. 不要なサービスを停止
+```
+systemctl stop postfix
+systemctl disable postfix
+```
