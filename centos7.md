@@ -99,3 +99,7 @@ LC_ALL=en_US.utf-8
   - CONFIG_NEUTRON_OVS_TUNNEL_IF=eth1
   - CONFIG_PROVISION_DEMO=n
   - ・・・
+
+###15. 不要なサービスを停止
+* systemctl stop postfix
+* systemctl disable postfix
