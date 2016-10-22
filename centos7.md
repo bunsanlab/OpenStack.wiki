@@ -58,9 +58,9 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 
 * partprobe /dev/loop0
 * pvcreate -y -ff /dev/loop0p1
-  -successfully create
+  - successfully create
 * vgcreate -y -f cinder-volumes /dev/loop0p1
-  -successfully create
+  - successfully create
 
 
 
