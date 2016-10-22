@@ -84,6 +84,13 @@ LC_ALL=en_US.utf-8
   - ・・・
 * systemctl restart ntpd
 
-###13. アンサーファイルの作成
+###14. アンサーファイルの作成
 * cd /root
 * packstack --gen-answer=param.txt
+
+* vi param.txt
+  - ・・・
+  - CONFIG_KEYSTONE_ADMIN_PW=password
+  - CONFIG_CINDER_VOLUMES_CREATE=n
+  - CONFIG_NEUTRON_ML2_TYPE_DRIVERS=vxlan,flat,vlan
+  - 
