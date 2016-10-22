@@ -82,3 +82,6 @@ LC_ALL=en_US.utf-8
   - ・・・
   - server 127.127.1.0
   - ・・・
+* systemctl restart ntpd
+
+###13. NTP Serverの設定
