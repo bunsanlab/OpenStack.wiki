@@ -1,4 +1,4 @@
-Welcome to the OpenStack wiki!
+#Welcome to the OpenStack wiki!
 
 ###OpenStackの構築手順  
 
