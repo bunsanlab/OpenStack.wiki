@@ -71,8 +71,8 @@ LC_ALL=en_US.utf-8
 ```
 server 127.127.1.0
 ```
-を追記
-
+を追記  
+再起動
 ```
 systemctl restart ntpd
 ```
