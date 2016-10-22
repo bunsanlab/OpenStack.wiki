@@ -21,3 +21,7 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
       * eth0は外部IP eth1 はOpenStackのprivateIP
       * 例：eth0:192.168.4.230   eth1: 172.16.0.2/24
 
+###2. IPv6 の無効化
+      * echo "net.ipv6.conf.all.disable_ipv6 = 1" >> /etc/sysctl.conf
+
+
