@@ -1,15 +1,37 @@
-###9. OpenStackインストール用 リポジトリインストール
+###1. Cinder用のLVMボリューム作成
+
+dd if=/dev/zero of=/root/cinder.img bs=1024M count=32
+
+###2. Cinder用のLVMボリューム作成
+* losetup -a
+* もし何も応答がなければ
+* losetup /dev/loop0 /root/cinder.img
+
+###3. Cinder用のLVMボリューム作成
+* parted -s /dev/loop0 'mklabel gpt'
+* parted -s /dev/loop0 'mkpart primary 0 -1'
+  - Warning 無視
+* parted -s /dev/loop0 'set 1 lvm on'
+* parted -s /dev/loop0 'print'
+
+* partprobe /dev/loop0
+* pvcreate -y -ff /dev/loop0p1
+  - successfully create
+* vgcreate -y -f cinder-volumes /dev/loop0p1
+  - successfully create
+
+###4. OpenStackインストール用 リポジトリインストール
 ```
 yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
 ```
 
-###11. リポの適用
+###5. リポの適用
 * yum update -y
 
-###12. Packstack インストール
+###6. Packstack インストール
 * yum install -y openstack-packstack
 
-###14. アンサーファイルの作成
+###7. アンサーファイルの作成
 * cd /root
 * packstack --gen-answer=param.txt
 
