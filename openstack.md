@@ -1,4 +1,13 @@
+###9. OpenStackインストール用 リポジトリインストール
+```
+yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
+```
 
+###11. リポの適用
+* yum update -y
+
+###12. Packstack インストール
+* yum install -y openstack-packstack
 
 ###14. アンサーファイルの作成
 * cd /root
