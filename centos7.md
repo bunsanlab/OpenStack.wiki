@@ -41,27 +41,6 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
   - ・・・
 * reboot
 
-###6. Cinder用のLVMボリューム作成
-* dd if=/dev/zero of=/root/cinder.img bs=1024M count=32
-
-###7. Cinder用のLVMボリューム作成
-* losetup -a
-* もし何も応答がなければ
-* losetup /dev/loop0 /root/cinder.img
-
-###8. Cinder用のLVMボリューム作成
-* parted -s /dev/loop0 'mklabel gpt'
-* parted -s /dev/loop0 'mkpart primary 0 -1'
-  - Warning 無視
-* parted -s /dev/loop0 'set 1 lvm on'
-* parted -s /dev/loop0 'print'
-
-* partprobe /dev/loop0
-* pvcreate -y -ff /dev/loop0p1
-  - successfully create
-* vgcreate -y -f cinder-volumes /dev/loop0p1
-  - successfully create
-
 ###10. シェル変数の設定
 * vi /etc/environment
 LANG=en_US.utf-8
@@ -74,7 +53,6 @@ LC_ALL=en_US.utf-8
   - server 127.127.1.0
   - ・・・
 * systemctl restart ntpd
-
 
 ###15. 不要なサービスを停止
 * systemctl stop postfix
