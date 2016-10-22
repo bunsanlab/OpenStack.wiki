@@ -61,20 +61,11 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
   - successfully create
 * vgcreate -y -f cinder-volumes /dev/loop0p1
   - successfully create
-###9. OpenStackインストール用 リポジトリインストール
-```
-yum install -y https://repos.fedorapeople.org/repos/openstack/openstack-mitaka/rdo-release-mitaka-5.noarch.rpm
-```
+
 ###10. シェル変数の設定
 * vi /etc/environment
 LANG=en_US.utf-8
 LC_ALL=en_US.utf-8
-
-###11. リポの適用
-* yum update -y
-
-###12. Packstack インストール
-* yum install -y openstack-packstack
 
 ###13. NTP Serverの設定
 * yum install -y ntp
