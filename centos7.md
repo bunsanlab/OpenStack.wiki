@@ -93,4 +93,6 @@ LC_ALL=en_US.utf-8
   - CONFIG_KEYSTONE_ADMIN_PW=password
   - CONFIG_CINDER_VOLUMES_CREATE=n
   - CONFIG_NEUTRON_ML2_TYPE_DRIVERS=vxlan,flat,vlan
-  - 
+  - CONFIG_NEUTRON_ML2_NETWORK_TYPES=vxlan,vlan
+  - CONFIG_NEUTRON_OVS_BRIDGE_MAPPINGS=physnet1:br-ex,physnet2:br-priv
+  - ・・・
