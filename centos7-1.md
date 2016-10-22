@@ -108,3 +108,8 @@ LC_ALL=en_US.utf-8
 * cd /root
 * packstack --answer-file=param.txt
   - Installation completed successfully が表示されるまで待機
+* ip a
+  - NIC周りが変更されていることを確認する
+* reboot
+###17. RabbitMQの起動
+* systemctl is-enabled rabbitmq-server
