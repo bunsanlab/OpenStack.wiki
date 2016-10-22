@@ -70,9 +70,3 @@ server 127.127.1.0
 ```
 systemctl restart ntpd
 ```
-
-###8. 不要なサービスを停止
-```
-systemctl stop postfix
-systemctl disable postfix
-```
