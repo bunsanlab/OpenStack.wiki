@@ -54,7 +54,14 @@ CONFIG_NEUTRON_OVS_TUNNEL_IF=eth1
 CONFIG_PROVISION_DEMO=n
 ```
 
-###8. OpenStackの自動構築
+
+###8. 不要なサービスを停止
+```
+systemctl stop postfix
+systemctl disable postfix
+```
+
+###9. OpenStackの自動構築
 ```
 cd /root
 packstack --answer-file=param.txt
@@ -66,7 +73,7 @@ ip a
 reboot
 ```
 
-###9. 各種サービスの起動
+###10. 各種サービスの起動
 ```
 systemctl is-enabled rabbitmq-server
 systemctl is-enabled httpd
