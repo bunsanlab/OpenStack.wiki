@@ -42,7 +42,7 @@ cd /root
 packstack --gen-answer=param.txt
 ```
 
-vi param.txt の以下の設定を変更
+~/param.txt の以下の設定を変更
 ```
 CONFIG_KEYSTONE_ADMIN_PW=password
 CONFIG_CINDER_VOLUMES_CREATE=n
