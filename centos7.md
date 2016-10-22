@@ -84,4 +84,6 @@ LC_ALL=en_US.utf-8
   - ・・・
 * systemctl restart ntpd
 
-###13. NTP Serverの設定
+###13. アンサーファイルの作成
+* cd /root
+* packstack --gen-answer=param.txt
