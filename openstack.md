@@ -8,7 +8,6 @@ losetup -a
 losetup /dev/loop0 /root/cinder.img
 ```
 
-###3. Cinder用のLVMボリューム作成
 ```
 parted -s /dev/loop0 'mklabel gpt'
 parted -s /dev/loop0 'mkpart primary 0 -1'
