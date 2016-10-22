@@ -19,4 +19,5 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 
 ####1-4. eth0 eth1 に適切なIPを設定
       * eth0は外部IP eth1 はOpenStackのprivateIP
+      * 例：eth0:192.168.4.230   eth1: 172.16.0.2/24
 
