@@ -35,16 +35,22 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 * systemctl disable NetworkManager
 
 ###5. SELinuxの無効化
-* vi /etc/sysconfig/selinux
-  - ・・・
-  - SELINUX=disabled
-  - ・・・
-* reboot
+* vi /etc/sysconfig/selinux の以下を変更
+```
+SELINUX=disabled
+```
+以下のコマンドうちPermissiveが出ていればok
+```
+setenforce 0
+getenforce
+```
 
 ###6. シェル変数の設定
-* vi /etc/environment
+vi /etc/environmentに以下を追記
+```
 LANG=en_US.utf-8
 LC_ALL=en_US.utf-8
+```
 
 ###7. NTP Serverの設定
 * yum install -y ntp
@@ -60,7 +66,6 @@ LC_ALL=en_US.utf-8
 server 127.127.1.0
 ```
 を追記
-
 
 ```
 systemctl restart ntpd
