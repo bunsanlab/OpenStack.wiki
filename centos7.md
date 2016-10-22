@@ -49,4 +49,12 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 * もし何も応答がなければ
 * losetup /dev/loop0 /root/cinder.img
 
+###8. Cinder用のLVMボリューム作成
+* parted -s /dev/loop0 'mklabel gpt'
+* parted -s /dev/loop0 'mkpart primary 0 -1'
+  - Warning 無視
+* parted -s /dev/loop0 'set 1 lvm on'
+* parted -s /dev/loop0 'print'
+
+
 
