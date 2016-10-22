@@ -26,7 +26,11 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
 * sysctl -p
   - 出力: net.ipv6.conf.all.disable_ipv6 = 1
 
-###2. ホスト名の変更
+###3. ホスト名の変更
 * vi /etc/hosts
   - 172.16.1.2 dh170.jpn.linux.com dh170
+
+###4. ネットワークマネージャーの停止
+* systemctl stop NetworkManager
+* systemctl disebled NetworkManager
 
