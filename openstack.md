@@ -1,12 +1,8 @@
 ###1. Cinder用のLVMボリューム作成
 ```
 dd if=/dev/zero of=/root/cinder.img bs=1024M count=32
-```
-###2. Cinder用のLVMボリューム作成
-```
 losetup -a
 ```
-
 * もし何も応答がなければ
 ```
 losetup /dev/loop0 /root/cinder.img
@@ -19,9 +15,6 @@ parted -s /dev/loop0 'mkpart primary 0 -1'
   (- Warning 無視)
 parted -s /dev/loop0 'set 1 lvm on'
 parted -s /dev/loop0 'print'
-```
-
-```
 partprobe /dev/loop0
 pvcreate -y -ff /dev/loop0p1
   (- successfully create)
