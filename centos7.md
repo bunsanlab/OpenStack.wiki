@@ -41,5 +41,12 @@ GRUB_CMDLINE_LINUX="rd.lvm.lv=centos/swap vconsole.font=latarcyrheb-sun16 rd.lvm
   - ・・・
 * reboot
 
-###5. Cinder用のLVMボリューム作成
+###6. Cinder用のLVMボリューム作成
 * dd if=/dev/zero of=/root/cinder.img bs=1024M count=32
+
+###7. Cinder用のLVMボリューム作成
+* losetup -a
+* もし何も応答がなければ
+* losetup /dev/loop0 /root/cinder.img
+
+
