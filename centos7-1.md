@@ -111,5 +111,10 @@ LC_ALL=en_US.utf-8
 * ip a
   - NIC周りが変更されていることを確認する
 * reboot
-###17. RabbitMQの起動
+
+###17. 各種サービスの起動
 * systemctl is-enabled rabbitmq-server
+* systemctl is-enabled httpd
+* systemctl is-enabled neutron-server
+* reboot
+
