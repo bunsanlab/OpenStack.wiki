@@ -45,7 +45,7 @@ vi /etc/sysconfig/selinux の以下を変更
 ```
 SELINUX=disabled
 ```
-以下のコマンドうちPermissiveが出ていればok
+以下のコマンドうちDisabled(Permissive)が出ていればok
 ```
 setenforce 0
 getenforce
